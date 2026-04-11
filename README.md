@@ -1,7 +1,7 @@
 <h1 align="center">Hi 👋, I'm VladOS63K</h1>
 <h3 align="center">A fullstack and C# developer from Russia</h3>
 
-- 🔭 I’m currently working on [scaM-forPC](https://github.com/VladOS63K/scaM-forPC)
+- 🔭 I’m currently working on ... (not determined, because work is currently underway on 3 projects)
 
 - 👨‍💻 All of my projects are available at [https://github.com/VladOS63K?tab=repositories](https://github.com/VladOS63K?tab=repositories)
 
